@@ -40,3 +40,7 @@ yarn-error.*
 /ios
 /android
 install.log
+install.log
+prebuild.log
+gradle*.log
+shots/
